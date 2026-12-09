@@ -1,0 +1,9 @@
+{
+  "modules": [
+    {
+      "id": "chatroom",
+      "version": "0.1.0",
+      "bundle_url": "https://raw.githubusercontent.com/BZachHuff/Crustacean-Games-Modules/main/bundles/chatroom.zip"
+    }
+  ]
+}
