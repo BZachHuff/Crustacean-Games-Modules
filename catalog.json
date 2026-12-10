@@ -1,9 +1,69 @@
 {
   "modules": [
     {
+      "id": "15-puzzle",
+      "version": "0.1.0",
+      "bundle_url": "https://api.github.com/repos/BZachHuff/Crustacean-Games-Modules/contents/bundles/15-puzzle.zip"
+    },
+    {
+      "id": "battleship",
+      "version": "0.1.0",
+      "bundle_url": "https://api.github.com/repos/BZachHuff/Crustacean-Games-Modules/contents/bundles/battleship.zip"
+    },
+    {
       "id": "chatroom",
       "version": "0.1.3",
       "bundle_url": "https://api.github.com/repos/BZachHuff/Crustacean-Games-Modules/contents/bundles/chatroom.zip"
+    },
+    {
+      "id": "chutes-and-ladders",
+      "version": "0.1.0",
+      "bundle_url": "https://api.github.com/repos/BZachHuff/Crustacean-Games-Modules/contents/bundles/chutes-and-ladders.zip"
+    },
+    {
+      "id": "dots-and-boxes",
+      "version": "0.1.0",
+      "bundle_url": "https://api.github.com/repos/BZachHuff/Crustacean-Games-Modules/contents/bundles/dots-and-boxes.zip"
+    },
+    {
+      "id": "four-in-a-row",
+      "version": "0.1.0",
+      "bundle_url": "https://api.github.com/repos/BZachHuff/Crustacean-Games-Modules/contents/bundles/four-in-a-row.zip"
+    },
+    {
+      "id": "hangman",
+      "version": "0.1.0",
+      "bundle_url": "https://api.github.com/repos/BZachHuff/Crustacean-Games-Modules/contents/bundles/hangman.zip"
+    },
+    {
+      "id": "mastermind",
+      "version": "0.1.0",
+      "bundle_url": "https://api.github.com/repos/BZachHuff/Crustacean-Games-Modules/contents/bundles/mastermind.zip"
+    },
+    {
+      "id": "memory",
+      "version": "0.1.0",
+      "bundle_url": "https://api.github.com/repos/BZachHuff/Crustacean-Games-Modules/contents/bundles/memory.zip"
+    },
+    {
+      "id": "minesweeper",
+      "version": "0.1.0",
+      "bundle_url": "https://api.github.com/repos/BZachHuff/Crustacean-Games-Modules/contents/bundles/minesweeper.zip"
+    },
+    {
+      "id": "peg-solitaire",
+      "version": "0.1.0",
+      "bundle_url": "https://api.github.com/repos/BZachHuff/Crustacean-Games-Modules/contents/bundles/peg-solitaire.zip"
+    },
+    {
+      "id": "reversi",
+      "version": "0.1.0",
+      "bundle_url": "https://api.github.com/repos/BZachHuff/Crustacean-Games-Modules/contents/bundles/reversi.zip"
+    },
+    {
+      "id": "simon",
+      "version": "0.1.0",
+      "bundle_url": "https://api.github.com/repos/BZachHuff/Crustacean-Games-Modules/contents/bundles/simon.zip"
     }
   ]
 }
